@@ -1,5 +1,3 @@
 package com.sunnychung.lib.multiplatform.kdatetime.annotation
 
-import kotlinx.parcelize.Parcelize
-
-actual typealias AndroidParcelize = Parcelize
+actual annotation class AndroidParcelize
